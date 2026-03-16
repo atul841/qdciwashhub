@@ -1,0 +1,151 @@
+.services-page {
+  padding: 20px;
+}
+
+.services-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.services-filters input,
+.services-filters   select {
+  padding: 8px 62px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 20px;
+}
+
+.services-table {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.services-head,
+.services-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.services-head {
+  font-weight: 600;
+  background: #f8f9fb;
+  font-size: 20px;
+}
+
+.service-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.service-name img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #eef3ea;
+  padding: 6px;
+}
+
+.empty {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+}
+
+/* Mobile View Fix */
+@media (max-width: 768px) {
+
+  .services-page {
+    padding: 12px;
+  }
+
+  .services-filters {   
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;           /* 👈 container full width */
+  }
+
+  .services-filters input,
+  .services-filters select,
+  .services-filters button {
+    width: 100%;          /* 👈 sab same width */
+    font-size: 14px;
+    height: 40px;         /* 👈 sab same height */
+    box-sizing: border-box;
+  }
+
+  .services-table {
+    background: transparent;
+  }
+
+  .services-head {
+    display: none; /* mobile me header chhupa do */
+  }
+
+  .services-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .services-row > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  .service-name {
+    gap: 8px;
+  }
+
+  .service-name img {
+    width: 30px;
+    height: 30px;
+    padding: 4px;
+  }
+
+  .empty {
+    padding: 24px;
+    font-size: 14px;
+  }
+}
+
+
+/* Show button */
+.services-filters button {
+  padding: 8px 14px;     /* 👈 height/width control */
+  font-size: 18px;       /* 👈 text size thoda chhota */
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  background: #6f89bd;
+  cursor: pointer;
+  min-width: 80px;       /* 👈 width kam */
+  width: 300px;
+}
+
+/* New Service button */
+.btn-new {
+  padding: 8px 14px;     /* 👈 width kam */
+  font-size: 18px;       /* 👈 font size kam */
+  min-width: 110px;     /* 👈 NEW SERVICE button thoda compact */
+  height: 36px;         /* 👈 fixed height */
+  border-radius: 4px;
+  border: none;
+  background: #0b1b34;  /* dark button */
+  color: #ffffff;
+  cursor: pointer;
+  width: 300px;
+}
+
+.btn-new:hover {
+  opacity: 0.9;
+}

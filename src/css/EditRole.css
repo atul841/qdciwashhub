@@ -1,0 +1,76 @@
+.edit-role-page {
+  padding: 20px;
+  background: #f4f6f9;
+  min-height: calc(100vh - 60px);
+}
+
+.edit-role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.edit-role-header h2 {
+  font-size: 20px;
+  color: #333;
+}
+
+.permissions-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.perm-group {
+  margin-bottom: 18px;
+}
+
+.perm-group h4 {
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #2f7dc1;
+}
+
+.perm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+}
+
+.perm-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #000;
+  background: #f8fafc;
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #e5eaf0;
+}
+
+.actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-primary {
+  background: #2f7dc1;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-secondary {
+  background: #f1f1f1;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,58 @@
+.perm-box {
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  background: #fff;
+}
+
+.perm-header {
+  background: #f5f5f5;
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.perm-body {
+  border-top: 1px solid #e5e5e5;
+}
+
+.perm-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
+
+.perm-row input {
+  transform: scale(1.1);
+}
+
+/* Wrapper jisme permissions aa rahi hain */
+.permissions-card,
+.perm-box {
+  max-height: 360px;        /* 👈 fixed height (as per UI) */
+  overflow-y: auto;        /* 👈 scroll sirf yahin hoga */
+}
+
+/* Agar multiple perm-box hain to parent ko scrollable rakho */
+.permissions-wrapper {
+  max-height: 420px;       /* dropdown/modal ke andar fit */
+  overflow-y: auto;
+  padding-right: 6px;     /* scrollbar ke liye thoda space */
+}
+
+/* Individual section (optional) */
+.perm-box {
+  margin-bottom: 10px;
+}
+
+/* Header sticky rahe jab scroll ho */
+.perm-header {
+  position: sticky;
+  top: 0;
+  background: #f5f5f5;
+  z-index: 2;
+}

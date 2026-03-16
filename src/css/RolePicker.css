@@ -1,0 +1,122 @@
+.role-picker-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Input box */
+.role-input {
+  border: 1px solid #ddd;
+  padding: 12px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fff;
+  font-size: 15px;
+  color: #000;
+}
+
+/* Dropdown container (outer) */
+.role-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  z-index: 9999;
+
+  max-height: 380px;      /* 👈 total dropdown height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header fixed rahe */
+.role-header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 2;
+  border-bottom: 1px solid #eee;
+}
+
+/* 👇 YAHAN SCROLL AAYEGA */
+.role-body {
+  max-height: 150px;     /* 👈 role list ki height */
+  overflow-y: auto;     /* 👈 yahin scroll */
+  padding: 10px;
+}
+
+/* Page scroll block ho jaaye jab dropdown scroll kare */
+.role-body {
+  overscroll-behavior: contain;
+}
+
+
+/* Header (search + close) */
+.role-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  position: sticky;      /* 👈 scroll karte time header chipka rahe */
+  top: 0;
+  background: #fff;
+  z-index: 2;
+}
+
+.role-header input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.role-header .close {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Body */
+.role-body {
+  padding: 10px;
+}
+
+/* Group title */
+.role-group h4 {
+  margin: 10px 0 6px;
+  font-size: 14px;
+  color: #000;
+  font-weight: 600;
+}
+
+/* Role item */
+.role-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #000;
+}
+
+.role-item:hover {
+  background: #f2f6ff;
+}
+
+.role-item.active {
+  background: #2f7dc1;
+  color: #fff;
+}
+
+/* Radio icon */
+.radio {
+  font-size: 18px;
+  line-height: 1;
+}
+
+

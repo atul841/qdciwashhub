@@ -1,0 +1,141 @@
+.marketplace-page {
+  padding: 20px;
+  color: #000;
+}
+
+.page-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  border: 1px solid #ddd;
+  padding: 8px 16px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  color: #000;
+  border-radius: 4px;
+}
+
+.tabs .active {
+  border-bottom: 3px solid #2f7dc1;
+  color: #2f7dc1;
+  font-weight: 600;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.plan-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  background: #fff;
+  transition: all 0.2s ease;
+  color: #000;
+}
+
+.plan-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.plan-card h1 {
+  font-size: 34px;
+  margin: 10px 0;
+  color: #000;
+}
+
+.plan-card h3 {
+  color: #000;
+}
+
+.plan-card p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #000;
+}
+
+.plan-card button {
+  margin-top: 15px;
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 110px;
+}
+
+.plan-card.popular {
+  border: 2px solid #ff4d4f;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: -30px;
+  background: #ff4d4f;
+  color: #fff;
+  padding: 4px 30px;
+  font-size: 12px;
+  transform: rotate(45deg);
+}
+
+/* Purchase Modal */
+.purchase-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 20px 24px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  color: #000;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  justify-content: center;
+}
+
+.pay-btn {
+  background: #2f7dc1;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #f1f1f1;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #000;
+}

@@ -1,0 +1,73 @@
+.multi-select {
+  position: relative;
+  min-width: 180px;
+}
+
+.multi-select-btn {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.multi-select-menu {
+  position: absolute;
+  top: 38px;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  padding: 6px;
+  z-index: 1000;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.option:hover {
+  background: #f0f4ff;
+}
+
+.option input {
+  accent-color: #2f7dc1;
+}
+
+/* Make all text black */
+.multi-select-btn,
+.multi-select-menu,
+.option,
+.option span {
+  color: #000;
+}
+
+/* Checkbox label text */
+.option {
+  color: #000;
+}
+
+/* Hover state text black hi rahe */
+.option:hover {
+  color: #000;
+  background: #f0f4ff;
+}
+
+/* Button text black */
+.multi-select-btn {
+  color: #000;
+}

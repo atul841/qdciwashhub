@@ -1,0 +1,124 @@
+.date-filter-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.calendar-btn {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.date-filter-popup {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  width: 260px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.quick-list {
+  width: 120px;
+  background: #f5f7fb;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quick-list button {
+  text-align: left;
+  padding: 6px 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.quick-list button:hover,
+.quick-list button.active {
+  background: #2f7dc1;
+  color: #fff;
+}
+
+.range-box {
+  flex: 1;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.range-box label {
+  display: block;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.range-box input {
+  width: 100%;
+  padding: 5px;
+  margin-top: 2px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.actions .submit {
+  background: #2f7dc1;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.actions .clear {
+  background: #f1f1f1;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+/* Make all text black inside date filter */
+.date-filter-popup,
+.quick-list,
+.quick-list button,
+.range-box,
+.range-box label,
+.range-box input,
+.actions .submit,
+.actions .clear {
+  color: #000;
+}
+
+/* Inputs placeholder bhi black */
+.range-box input::placeholder {
+  color: #000;
+}
+
+/* Buttons default text black (except active/hover jahan white chahiye) */
+.quick-list button {
+  color: #000;
+}
+
+/* Active/hover pe white hi rahe (tumhara existing) */
+.quick-list button:hover,
+.quick-list button.active {
+  background: #2f7dc1;
+  color: #fff;
+}
+
+/* Optional: calendar button text black */
+.calendar-btn {
+  color: #000;
+}

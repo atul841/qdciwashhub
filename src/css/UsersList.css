@@ -1,0 +1,82 @@
+.users-page {
+  padding: 20px;
+}
+
+.users-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto auto;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.users-filters input,
+.users-filters select {
+  padding: 9px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #000;
+  background: #fff;
+}
+
+.search-input {
+  padding-left: 30px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='gray'%3E%3Cpath d='M11.742 10.344l3.387 3.387-1.397 1.397-3.387-3.387a6.5 6.5 0 111.397-1.397z'/%3E%3C/svg%3E") no-repeat 8px center;
+}
+
+.btn-show {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #000;
+  
+  
+}
+
+.btn-new {
+  background: #1f2d3d;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.users-table th,
+.users-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 13px;
+}
+
+.users-table th {
+  background: #f7f9fc;
+  color: #2f7dc1;
+  font-weight: 600;
+}
+
+.status {
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.status.active {
+  background: #e6f7ee;
+  color: #1a8f5a;
+}
+
+.status.inactive {
+  background: #fdecea;
+  color: #d93025;
+}

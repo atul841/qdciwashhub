@@ -1,0 +1,142 @@
+/* Page */
+.categories-page {
+  padding: 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+/* Top filters bar */
+.categories-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.categories-filters input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-sequence {
+  padding: 10px 4px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+  color: black;
+}
+
+.btn-sequence:hover {
+  background: #f1f3f7;
+}
+
+.btn-new {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  background: #0b1b34;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-new:hover {
+  opacity: 0.9;
+}
+
+/* Table */
+.categories-table {
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.categories-head,
+.categories-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.categories-head {
+  font-weight: 600;
+  color: #506690;
+  background: #f8f9fb;
+}
+
+.categories-row {
+  font-size: 14px;
+}
+
+.categories-row:hover {
+  background: #f9fbff;
+}
+
+/* Empty */
+.categories-empty {
+  padding: 40px;
+  text-align: center;
+  color: #999;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+
+  .categories-page {
+    padding: 12px;
+  }
+
+  .categories-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .categories-filters input,
+  .btn-sequence,
+  .btn-new {
+    width: 92%;
+  }
+
+  .categories-table {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .categories-head {
+    display: none; /* mobile me header hide */
+  }
+
+  .categories-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    background: #ffffff;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .categories-row > div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+
+  .categories-row > div::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #506690;
+  }
+}

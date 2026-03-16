@@ -1,0 +1,91 @@
+.backup-page {
+  padding: 20px;
+}
+
+.backup-card {
+  max-width: 900px;
+  background: #fff;
+  border-radius: 6px;
+  padding: 25px;
+  margin: 0 auto;
+}
+
+.backup-title {
+  font-size: 22px;
+  margin-bottom: 6px;
+  color: #666;
+}
+
+.backup-desc {
+  color: #999;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.backup-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 15px;
+}
+
+.backup-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.backup-icon {
+  font-size: 32px;
+  color: #5b9bd5;
+}
+
+.drive-logo {
+  width: 36px;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #2f7dc1;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.schedule-box {
+  margin-top: 20px;
+  border-top: 1px dashed #ddd;
+  padding-top: 15px;
+}
+
+.schedule-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.schedule-row select,
+.schedule-row input {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.backup-status {
+  margin-top: 10px;
+  font-size: 13px;
+  color: green;
+}
